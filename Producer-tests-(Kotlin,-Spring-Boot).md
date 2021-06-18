@@ -9,6 +9,15 @@ https://mvnrepository.com/artifact/au.com.dius.pact.provider/junit5spring
 A very simplistic example
 
 ```kt
+import au.com.dius.pact.provider.junit5.PactVerificationContext
+import au.com.dius.pact.provider.junitsupport.Provider
+import au.com.dius.pact.provider.junitsupport.State
+import au.com.dius.pact.provider.junitsupport.loader.PactBroker
+import au.com.dius.pact.provider.spring.junit5.PactVerificationSpringProvider
+import org.junit.jupiter.api.TestTemplate
+import org.junit.jupiter.api.extension.ExtendWith
+import org.springframework.boot.test.context.SpringBootTest
+
 @PactBroker
 @Provider("your-provider-name")
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.DEFINED_PORT)
