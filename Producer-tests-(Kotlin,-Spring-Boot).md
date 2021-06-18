@@ -1,2 +1,37 @@
-# Producer tests (Kotlin, Spring Boot)
+# What to use
 
+https://mvnrepository.com/artifact/au.com.dius.pact.provider/junit5spring
+
+`testImplementation("au.com.dius.pact.provider:junit5spring:4.2.6")`
+
+# How to write producer tests
+
+A very simplistic example
+
+```kt
+@PactBroker
+@Provider("your-provider-name")
+@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.DEFINED_PORT)
+@ActiveProfiles("test", "local")
+class PactTest {
+  @TestTemplate
+  @ExtendWith(PactVerificationSpringProvider::class)
+  fun pactVerificationTestTemplate(context: PactVerificationContext) {
+    context.verifyInteraction()
+  }
+
+  @State(
+    "a state in your contract",
+    "another state that needs the same behaviour",
+  )
+  fun `describing this state`() {
+    // setup the state according to expectations
+  }
+}
+```
+
+## Example
+
+Test code: https://github.com/ministryofjustice/hmpps-interventions-service/tree/b5721ed94e2a2966eb66312eba22d49f7bcc9dc9/src/test/kotlin/uk/gov/justice/digital/hmpps/hmppsinterventionsservice/integration/pact
+
+In the interventions team, the 
