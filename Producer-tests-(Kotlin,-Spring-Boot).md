@@ -39,8 +39,14 @@ class PactTest {
 }
 ```
 
+## How to run the tests
+
+TBD
+
+## How to configure which consumer tags to use
+
+TBD
+
 ## Example
 
 Test code: https://github.com/ministryofjustice/hmpps-interventions-service/tree/b5721ed94e2a2966eb66312eba22d49f7bcc9dc9/src/test/kotlin/uk/gov/justice/digital/hmpps/hmppsinterventionsservice/integration/pact
-
-In the interventions team, the 
