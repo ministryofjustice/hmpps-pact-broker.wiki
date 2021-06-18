@@ -47,6 +47,7 @@ class PactTest {
 - pact broker password
 - consumer tag(s) used to verify
 
+**Steps**:
 1. Run the Junit tests
 1. TBD
 
