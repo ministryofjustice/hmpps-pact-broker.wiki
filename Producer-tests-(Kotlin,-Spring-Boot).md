@@ -6,7 +6,7 @@ https://mvnrepository.com/artifact/au.com.dius.pact.provider/junit5spring
 
 # How to write producer tests
 
-A very simplistic example
+A very simplistic example (we could add this to this repo's codebase and make it run nightly to demonstrate working code):
 
 ```kt
 import au.com.dius.pact.provider.junit5.PactVerificationContext
