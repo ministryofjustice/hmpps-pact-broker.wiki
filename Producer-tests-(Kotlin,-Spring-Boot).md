@@ -39,11 +39,11 @@ class PactTest {
 }
 ```
 
-## How to run the tests
+# How to run the tests
 
 TBD
 
-## How to configure which consumer tags to use
+# How to configure which consumer tags to use
 
 TBD
 
