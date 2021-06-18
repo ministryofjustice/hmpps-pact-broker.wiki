@@ -39,9 +39,16 @@ class PactTest {
 }
 ```
 
-# How to run the tests
+# How to run and publish the verification results
 
-TBD
+**Requires**:
+- pact broker host
+- pact broker username
+- pact broker password
+- consumer tag(s) used to verify
+
+1. Run the Junit tests
+1. TBD
 
 # How to configure which consumer tags to use
 
